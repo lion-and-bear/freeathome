@@ -12,14 +12,15 @@ repos:
       - id: trailing-whitespace
 
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: v4.19.3
+    rev: v4.20.1
     hooks:
       - id: commitizen
 
   - repo: https://github.com/golangci/golangci-lint
-    rev: v2.15.0
+    rev: v2.16.0
     hooks:
       - id: golangci-lint
+        language_version: 1.27.5
 
   - repo: https://github.com/tekwizely/pre-commit-golang
     rev: v1.0.0-rc.4
